@@ -13,10 +13,7 @@ echo ""
 echo "1️⃣  Connexion en tant qu'admin..."
 LOGIN_RESPONSE=$(curl -s -X POST "$BASE_URL/auth/login" \
   -H "Content-Type: application/json" \
-  -d '{
-    "email": "admin@teamfitness.com",
-    "password": "admin123"
-  }')
+  -d "{\"email\": \"admin@teamfitness.com\", \"password\": \"${SEED_ADMIN_PASSWORD:?Définir SEED_ADMIN_PASSWORD}\"}")
 
 TOKEN=$(echo $LOGIN_RESPONSE | grep -o '"token":"[^"]*' | cut -d'"' -f4)
 

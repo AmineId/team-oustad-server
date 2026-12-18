@@ -171,7 +171,7 @@ node test-acknowledge-payment.js
 # 1. Connexion
 curl -X POST http://localhost:3000/auth/login \
   -H "Content-Type: application/json" \
-  -d '{"email": "admin@teamfitness.com", "password": "admin123"}'
+  -d '{"email": "admin@teamfitness.com", "password": "<SEED_ADMIN_PASSWORD>"}'
 
 # 2. Acquitter un paiement
 curl -X POST http://localhost:3000/subscriptions/payments/199/acknowledge \

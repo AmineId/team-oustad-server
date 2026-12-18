@@ -50,7 +50,7 @@ npm run db:seed
 
 | Email | Mot de passe | Nom | Rôle | Salle |
 |-------|--------------|-----|------|-------|
-| owner@teamfitness.com | owner123 | Sarah Johnson | owner | Gym 1 |
+| owner@teamfitness.com | <SEED_OWNER_PASSWORD> | Sarah Johnson | owner | Gym 1 |
 
 **Permissions**: Gestion complète (admins, salles, rapports, types d'abonnements)
 
@@ -58,8 +58,8 @@ npm run db:seed
 
 | Email | Mot de passe | Nom | Rôle | Salle |
 |-------|--------------|-----|------|-------|
-| admin@teamfitness.com | admin123 | Mike Anderson | admin | Gym 1 |
-| admin2@teamfitness.com | admin123 | Lisa Martinez | admin | Gym 2 |
+| admin@teamfitness.com | <SEED_ADMIN_PASSWORD> | Mike Anderson | admin | Gym 1 |
+| admin2@teamfitness.com | <SEED_ADMIN_PASSWORD> | Lisa Martinez | admin | Gym 2 |
 
 **Permissions**: Gestion membres, abonnements, paiements de leur salle
 
@@ -67,16 +67,16 @@ npm run db:seed
 
 | Email | Mot de passe | Nom | Abonnement | Statut | Salle |
 |-------|--------------|-----|------------|--------|-------|
-| bob@example.com | member123 | Bob Williams | Premium | Actif (2 mois) | Gym 1 |
-| charlie@example.com | member123 | Charlie Brown | Basic | Actif (10 jours) | Gym 1 |
-| alice@example.com | member123 | Alice Smith | VIP | Actif (6 mois) | Gym 1 |
-| david@example.com | member123 | David Johnson | Standard | Actif (20 jours) | Gym 2 |
-| emma@example.com | member123 | Emma Davis | Corporate | **Pausé** (retard) | Gym 2 |
-| frank@example.com | member123 | Frank Martin | Étudiant | Actif (5 jours) | Gym 1 |
-| grace@example.com | member123 | Grace Lee | Découverte | Actif (2 jours) | Gym 2 |
-| henry@example.com | member123 | Henry Wilson | Senior | **Expiré** | Gym 1 |
-| iris@example.com | member123 | Iris Thompson | Basic | **Annulé** | Gym 2 |
-| jack@example.com | member123 | Jack Brown | Bronze (ancien) | Actif (4 mois) | Gym 1 |
+| bob@example.com | <SEED_MEMBER_PASSWORD> | Bob Williams | Premium | Actif (2 mois) | Gym 1 |
+| charlie@example.com | <SEED_MEMBER_PASSWORD> | Charlie Brown | Basic | Actif (10 jours) | Gym 1 |
+| alice@example.com | <SEED_MEMBER_PASSWORD> | Alice Smith | VIP | Actif (6 mois) | Gym 1 |
+| david@example.com | <SEED_MEMBER_PASSWORD> | David Johnson | Standard | Actif (20 jours) | Gym 2 |
+| emma@example.com | <SEED_MEMBER_PASSWORD> | Emma Davis | Corporate | **Pausé** (retard) | Gym 2 |
+| frank@example.com | <SEED_MEMBER_PASSWORD> | Frank Martin | Étudiant | Actif (5 jours) | Gym 1 |
+| grace@example.com | <SEED_MEMBER_PASSWORD> | Grace Lee | Découverte | Actif (2 jours) | Gym 2 |
+| henry@example.com | <SEED_MEMBER_PASSWORD> | Henry Wilson | Senior | **Expiré** | Gym 1 |
+| iris@example.com | <SEED_MEMBER_PASSWORD> | Iris Thompson | Basic | **Annulé** | Gym 2 |
+| jack@example.com | <SEED_MEMBER_PASSWORD> | Jack Brown | Bronze (ancien) | Actif (4 mois) | Gym 1 |
 
 ---
 

@@ -30,7 +30,7 @@ curl -X POST http://localhost:3000/auth/login \
   -H "Content-Type: application/json" \
   -d '{
     "email": "admin@teamfitness.com",
-    "password": "admin123"
+    "password": "<SEED_ADMIN_PASSWORD>"
   }'
 ```
 **Récupérez le token** de la réponse.

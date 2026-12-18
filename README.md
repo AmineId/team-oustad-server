@@ -122,7 +122,7 @@ POST /subscriptions/payments/259/acknowledge
 ### Données de Test
 Après le seed, utilisez **Olivia** :
 - Email: `olivia@example.com`
-- Password: `member123`
+- Password: `<SEED_MEMBER_PASSWORD>`
 - Abonnement: Découverte (pending)
 - 12 paiements à acquitter
 
@@ -235,19 +235,21 @@ npm test           # Lancer les tests
 
 ## 📊 Données de Test (Seed)
 
+> ⚠️ **Dev uniquement — ne jamais jouer ce seed en production** (il efface toute la base). Les mots de passe des comptes de seed sont définis dans votre `.env` local (`SEED_OWNER_PASSWORD`, `SEED_ADMIN_PASSWORD`, `SEED_MEMBER_PASSWORD`, voir `.env.example`). Le seed refuse de s'exécuter si `NODE_ENV=production`.
+
 ### Comptes Administrateurs
 ```
-Owner:  owner@teamfitness.com / owner123
-Admin1: admin@teamfitness.com / admin123
-Admin2: admin2@teamfitness.com / admin123
+Owner:  owner@teamfitness.com / <SEED_OWNER_PASSWORD>
+Admin1: admin@teamfitness.com / <SEED_ADMIN_PASSWORD>
+Admin2: admin2@teamfitness.com / <SEED_ADMIN_PASSWORD>
 ```
 
 ### Membres de Test
 ```
-Olivia:  olivia@example.com / member123  (abonnement pending ⏳)
-Bob:     bob@example.com / member123     (Premium actif)
-Charlie: charlie@example.com / member123 (Basic actif)
-Alice:   alice@example.com / member123   (VIP actif)
+Olivia:  olivia@example.com / <SEED_MEMBER_PASSWORD>  (abonnement pending ⏳)
+Bob:     bob@example.com / <SEED_MEMBER_PASSWORD>     (Premium actif)
+Charlie: charlie@example.com / <SEED_MEMBER_PASSWORD> (Basic actif)
+Alice:   alice@example.com / <SEED_MEMBER_PASSWORD>   (VIP actif)
 ```
 
 ---

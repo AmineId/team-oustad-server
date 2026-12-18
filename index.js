@@ -1,6 +1,6 @@
 const express = require('express');
 const { PrismaClient } = require('@prisma/client');
-require('dotenv').config();
+require('./config/env');
 
 console.log('🚀 Démarrage du serveur Team Fitness...');
 

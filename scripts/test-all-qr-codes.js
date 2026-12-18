@@ -8,10 +8,10 @@ async function testAllUserQRCodes() {
 
     // Test data for different user types
     const testUsers = [
-      { email: 'owner@teamfitness.com', password: 'owner123', role: 'OWNER' },
-      { email: 'admin@teamfitness.com', password: 'admin123', role: 'ADMIN' },
-      { email: 'bob@example.com', password: 'member123', role: 'MEMBER' },
-      { email: 'charlie@example.com', password: 'member123', role: 'MEMBER' }
+      { email: 'owner@teamfitness.com', password: process.env.SEED_OWNER_PASSWORD, role: 'OWNER' },
+      { email: 'admin@teamfitness.com', password: process.env.SEED_ADMIN_PASSWORD, role: 'ADMIN' },
+      { email: 'bob@example.com', password: process.env.SEED_MEMBER_PASSWORD, role: 'MEMBER' },
+      { email: 'charlie@example.com', password: process.env.SEED_MEMBER_PASSWORD, role: 'MEMBER' }
     ];
 
     for (const testUser of testUsers) {

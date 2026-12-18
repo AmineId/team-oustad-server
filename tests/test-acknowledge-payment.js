@@ -20,7 +20,7 @@ async function testAcknowledgePayment() {
     log('🔐', 'Connexion en tant qu\'admin...');
     const loginResponse = await axios.post(`${BASE_URL}/auth/login`, {
       email: 'admin@teamfitness.com',
-      password: 'admin123'
+      password: process.env.SEED_ADMIN_PASSWORD
     });
 
     const token = loginResponse.data.token;

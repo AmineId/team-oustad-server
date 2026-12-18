@@ -40,7 +40,7 @@ async function migrateUsers() {
 
     for (const member of members) {
       // Créer l'utilisateur commun (mot de passe par défaut si null)
-      const defaultPassword = member.password || await bcrypt.hash('member123', 10);
+      const defaultPassword = member.password || await bcrypt.hash(process.env.SEED_MEMBER_PASSWORD, 10);
 
       const user = await prisma.user.create({
         data: {

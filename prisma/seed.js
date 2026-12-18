@@ -1,7 +1,21 @@
+require('dotenv').config();
 const { PrismaClient } = require('@prisma/client');
-const prisma = new PrismaClient();
 const bcrypt = require('bcryptjs');
 const crypto = require('crypto');
+
+// Seed de DÉVELOPPEMENT uniquement : il efface toute la base.
+if (process.env.NODE_ENV === "production" && process.env.ALLOW_SEED_IN_PRODUCTION !== "true") {
+  console.error("❌ Seed refusé : NODE_ENV=production. Ce seed efface toutes les données.");
+  process.exit(1);
+}
+
+const { SEED_OWNER_PASSWORD, SEED_ADMIN_PASSWORD, SEED_MEMBER_PASSWORD } = process.env;
+if (!SEED_OWNER_PASSWORD || !SEED_ADMIN_PASSWORD || !SEED_MEMBER_PASSWORD) {
+  console.error("❌ Définissez SEED_OWNER_PASSWORD, SEED_ADMIN_PASSWORD et SEED_MEMBER_PASSWORD dans .env (dev uniquement).");
+  process.exit(1);
+}
+
+const prisma = new PrismaClient();
 
 async function main() {
   console.log('🌱 Début du seed de la base de données...\n');
@@ -32,9 +46,9 @@ async function main() {
 
   // Hash des mots de passe
   console.log('🔐 Génération des mots de passe...');
-  const hashed = await bcrypt.hash('admin123', 10);
-  const memberPassword = await bcrypt.hash('member123', 10);
-  const ownerPassword = await bcrypt.hash('owner123', 10);
+  const hashed = await bcrypt.hash(SEED_ADMIN_PASSWORD, 10);
+  const memberPassword = await bcrypt.hash(SEED_MEMBER_PASSWORD, 10);
+  const ownerPassword = await bcrypt.hash(SEED_OWNER_PASSWORD, 10);
   console.log('✅ Mots de passe générés\n');
 
   // Créer les salles de sport
@@ -1595,13 +1609,13 @@ async function main() {
   console.log('🔐 Identifiants de test:');
   console.log('   Owner:');
   console.log('     - Email: owner@teamfitness.com');
-  console.log('     - Password: owner123\n');
+  console.log('     - Password: (SEED_OWNER_PASSWORD)\n');
   console.log('   Admin (Gym 1):');
   console.log('     - Email: admin@teamfitness.com');
-  console.log('     - Password: admin123\n');
+  console.log('     - Password: (SEED_ADMIN_PASSWORD)\n');
   console.log('   Admin (Gym 2):');
   console.log('     - Email: admin2@teamfitness.com');
-  console.log('     - Password: admin123\n');
+  console.log('     - Password: (SEED_ADMIN_PASSWORD)\n');
   console.log('   Members:');
   console.log('     - bob@example.com (Premium actif, 2 mois, Gym 1)');
   console.log('     - charlie@example.com (Basic actif, 10 jours, Gym 1)');
@@ -1613,7 +1627,7 @@ async function main() {
   console.log('     - henry@example.com (Senior EXPIRÉ, Gym 1)');
   console.log('     - iris@example.com (Basic ANNULÉ, Gym 2)');
   console.log('     - jack@example.com (Bronze ancien type actif, 4 mois, Gym 1)');
-  console.log('     - Password pour tous: member123\n');
+  console.log('     - Password pour tous: (SEED_MEMBER_PASSWORD)\n');
   
   console.log('📊 Types d\'abonnements disponibles:');
   console.log('   - Basic (29.99€/mois): Accès essentiel');
