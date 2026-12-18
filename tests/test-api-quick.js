@@ -15,7 +15,7 @@ async function quickAPITest() {
     console.log('\n2️⃣ Login admin...');
     const login = await axios.post(`${BASE_URL}/auth/login`, {
       email: 'admin@teamfitness.com',
-      password: 'admin123'
+      password: process.env.SEED_ADMIN_PASSWORD
     });
     console.log('✅ Login réussi');
     const token = login.data.token;

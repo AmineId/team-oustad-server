@@ -9,7 +9,7 @@ const { getActiveSubscription, getSubscriptionsWithStatus } = require('../utils/
 
 const prisma = new PrismaClient();
 
-const JWT_SECRET = process.env.JWT_SECRET || 'change_this_secret';
+const { JWT_SECRET } = require('../config/env');
 
 // Protected routes middleware
 const auth = require('../middleware/auth');
@@ -44,7 +44,7 @@ const sanitizeEmail = (email) => {
  *                 example: "admin@teamfitness.com"
  *               password:
  *                 type: string
- *                 example: "admin123"
+ *                 example: "votre-mot-de-passe"
  *     responses:
  *       200:
  *         description: Connexion réussie

@@ -1,6 +1,6 @@
 const jwt = require('jsonwebtoken');
 
-const JWT_SECRET = process.env.JWT_SECRET || 'change_this_secret';
+const { JWT_SECRET } = require('../config/env');
 
 module.exports = function (req, res, next) {
   console.log(`🔐 Auth middleware - Route: ${req.method} ${req.path}`);

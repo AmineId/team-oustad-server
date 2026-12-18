@@ -124,7 +124,7 @@ Exemple d'appel pour récupérer le token :
 ```dart
 final res = await http.post(Uri.parse('$baseUrl/auth/login'),
   headers: {'Content-Type': 'application/json'},
-  body: json.encode({'email': 'alice@example.com', 'password': 'admin123'}),
+  body: json.encode({'email': 'alice@example.com', 'password': '<SEED_ADMIN_PASSWORD>'}),
 );
 if (res.statusCode == 200) {
   final body = json.decode(res.body);

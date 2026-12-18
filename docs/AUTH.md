@@ -19,19 +19,19 @@
 
 ### Owner (Super Admin)
 - **Email** : `owner@teamfitness.com`
-- **Password** : `owner123`
+- **Password** : `<SEED_OWNER_PASSWORD>`
 
 ### Admin
 - **Email** : `admin@teamfitness.com`
-- **Password** : `admin123`
+- **Password** : `<SEED_ADMIN_PASSWORD>`
 
 ### Membres
 - **Bob Member**
   - Email : `bob@example.com`
-  - Password : `member123`
+  - Password : `<SEED_MEMBER_PASSWORD>`
 - **Charlie Member**
   - Email : `charlie@example.com`
-  - Password : `member123`
+  - Password : `<SEED_MEMBER_PASSWORD>`
 
 ## Architecture
 
@@ -50,7 +50,7 @@ Connexion pour admin et membre.
 ```json
 {
   "email": "admin@teamfitness.com",
-  "password": "admin123"
+  "password": "<SEED_ADMIN_PASSWORD>"
 }
 ```
 

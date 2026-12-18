@@ -12,7 +12,7 @@ async function getAdminToken() {
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         email: 'admin@teamfitness.com',
-        password: 'admin123'
+        password: process.env.SEED_ADMIN_PASSWORD
       })
     });
 

@@ -9,28 +9,28 @@ async function testQRScan() {
     const testCases = [
       {
         email: 'owner@teamfitness.com',
-        password: 'owner123',
+        password: process.env.SEED_OWNER_PASSWORD,
         role: 'OWNER',
         expectedAccess: true,
         description: 'Owner - accès toujours autorisé'
       },
       {
         email: 'admin@teamfitness.com',
-        password: 'admin123',
+        password: process.env.SEED_ADMIN_PASSWORD,
         role: 'ADMIN',
         expectedAccess: true,
         description: 'Admin - accès à sa salle'
       },
       {
         email: 'bob@example.com',
-        password: 'member123',
+        password: process.env.SEED_MEMBER_PASSWORD,
         role: 'MEMBER',
         expectedAccess: true,
         description: 'Member avec abonnement actif'
       },
       {
         email: 'charlie@example.com',
-        password: 'member123',
+        password: process.env.SEED_MEMBER_PASSWORD,
         role: 'MEMBER',
         expectedAccess: false,
         description: 'Member avec abonnement expiré (test)'

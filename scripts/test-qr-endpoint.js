@@ -10,7 +10,7 @@ async function testQREndpoint() {
     console.log('1. Connexion en tant que membre...');
     const loginResponse = await axios.post('http://localhost:3000/auth/login', {
       email: 'bob@example.com',
-      password: 'member123'
+      password: process.env.SEED_MEMBER_PASSWORD
     });
 
     const token = loginResponse.data.token;

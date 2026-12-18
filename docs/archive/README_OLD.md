@@ -99,15 +99,15 @@ npm start
 
 ### Owner (Super Admin)
 - Email: `owner@teamfitness.com`
-- Password: `owner123`
+- Password: `<SEED_OWNER_PASSWORD>`
 
 ### Admin
 - Email: `admin@teamfitness.com`
-- Password: `admin123`
+- Password: `<SEED_ADMIN_PASSWORD>`
 
 ### Membres
-- Bob: `bob@example.com` / `member123` (Code QR: généré dynamiquement)
-- Charlie: `charlie@example.com` / `member123` (Code QR: généré dynamiquement)
+- Bob: `bob@example.com` / `<SEED_MEMBER_PASSWORD>` (Code QR: généré dynamiquement)
+- Charlie: `charlie@example.com` / `<SEED_MEMBER_PASSWORD>` (Code QR: généré dynamiquement)
 
 ## 🌐 Endpoints principaux
 

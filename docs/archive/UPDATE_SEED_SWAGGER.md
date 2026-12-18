@@ -32,7 +32,7 @@ const oliviaSubscription = await prisma.subscription.create({
 
 **Identifiants de test pour Olivia** :
 - Email: `olivia@example.com`
-- Password: `member123`
+- Password: `<SEED_MEMBER_PASSWORD>`
 - Abonnement: Découverte (19.99€/mois)
 - Statut: `pending` (en attente d'activation)
 - 12 paiements mensuels à acquitter
@@ -141,13 +141,13 @@ Après le seed, vous avez accès à :
 ### Membre avec Abonnement Pending
 - **Olivia Martinez**
   - Email: `olivia@example.com`
-  - Password: `member123`
+  - Password: `<SEED_MEMBER_PASSWORD>`
   - Abonnement: Découverte (pending)
   - 12 paiements en attente
 
 ### Utilisateurs Admin
-- **admin@teamfitness.com** (Password: `admin123`) - Gym 1
-- **admin2@teamfitness.com** (Password: `admin123`) - Gym 2
+- **admin@teamfitness.com** (Password: `<SEED_ADMIN_PASSWORD>`) - Gym 1
+- **admin2@teamfitness.com** (Password: `<SEED_ADMIN_PASSWORD>`) - Gym 2
 
 ### Autres Membres (pour comparaison)
 - **bob@example.com** - Abonnement Premium (active)

@@ -19,7 +19,7 @@ async function testUserSetupWorkflow() {
     console.log('1️⃣ Connexion en tant qu\'admin...');
     const loginResponse = await axios.post(`${BASE_URL}/auth/login`, {
       email: 'admin@teamfitness.com',
-      password: 'admin123'
+      password: process.env.SEED_ADMIN_PASSWORD
     });
     
     adminToken = loginResponse.data.token;
